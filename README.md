@@ -1,3 +1,4 @@
+The website - https://rajat1092.github.io/UnFretful/
 HI,
 so im a grade 12 studnet and a guitar player and i always wanteda website where i can just put the note and what type of scale i wanna learn and just get the entire scale for me instead of searching on the internt and watching countless wideos on youtube.
 Main purpose:
