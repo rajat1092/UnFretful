@@ -1,5 +1,5 @@
 /**
- * UnFretful — Guitar Theory & Fretboard Visualizer
+ * GTScales — Guitar Theory & Fretboard Visualizer
  */
 
 // Global State
@@ -393,7 +393,7 @@ function checkMobileNotice() {
   if (!notice || !dismissBtn) return;
 
   const isMobile = window.innerWidth <= 640;
-  const dismissed = sessionStorage.getItem('unfretful_mobile_dismissed');
+  const dismissed = sessionStorage.getItem('gtscales_mobile_dismissed');
 
   if (isMobile && !dismissed) {
     notice.classList.add('is-visible');
@@ -401,6 +401,6 @@ function checkMobileNotice() {
 
   dismissBtn.addEventListener('click', () => {
     notice.classList.remove('is-visible');
-    sessionStorage.setItem('unfretful_mobile_dismissed', 'true');
+    sessionStorage.setItem('gtscales_mobile_dismissed', 'true');
   });
 }
